@@ -1,0 +1,143 @@
+* {
+    box-sizing: border-box;
+}
+
+body{
+    font: Arial, Helvetica, sans-serif;
+    margin: 0; 
+    padding: 0;
+}
+
+.container{    
+    width: 95%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    height: 150hv;
+}
+/* ---------- HEADER ----------- */
+.header{
+    background-color: #004B70;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;    
+    }
+
+.header div{    
+    color: white;
+    text-align: center;
+    padding: 5px;
+    margin: 2px;
+}
+
+#UNADlogo img{
+    background-color: white;
+    width: 120px;
+    border-style: groove;
+    border-color: rgb(179, 173, 173);
+    border-radius: 10px;
+}
+
+/* --------- TITLE --------- */
+.title{    
+    color: #004B70;
+    text-align: center;
+    padding-inline-start: 5px;
+    margin: 2px;
+}
+/* --------- MENU -------- */
+#menu{
+    background-color: #004B70;
+    padding: 20px 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+/* menu ajustes generales */
+#menu a{ 
+    padding: 0 30px;
+    height: 30px;
+    border-right: 1px solid white;
+}
+/* para borrar la linea del final */
+#menu a:last-child{ 
+    border-right: none;
+}
+
+/* menu ajustes de estilo */
+#menu a{
+    text-decoration: none; 
+    text-transform: uppercase; 
+    font-size: 17px;
+    color: white;
+    line-height: 30px;
+    transition: font-size 0.3s ease;
+}
+
+#menu a:hover, #menu a.active{ 
+    font-size: 20px;
+    font-weight: bold;
+    color: #e0b114; 
+}
+
+@media screen and (max-width: 700px){
+    #menu{
+        flex-direction: column;       
+        align-content: center;         
+    }
+    #menu a {       
+        border-right: none;       
+    }    
+}
+@media screen and (max-width: 435px){
+    #menu{        
+        flex-direction: column;       
+        align-content: center;         
+    }
+    #menu a {
+        border-right: none;
+        padding: 40px 55px;        
+    }
+    #menu a:hover, #menu a.active{        
+        font-size: inherit;
+        border-right: none;
+        font-weight: normal;       
+    }
+}
+/* ---------- COLUMNS ---------- */
+.column{    
+    display: flex;
+    font-size: 20px;   
+    padding: 10px;
+    margin: 7px;
+    border: 1px solid #004B70;
+    border-radius: 10px;
+    padding: 10px 30px;
+    color: #004B70;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;     
+    /* background-color: red; */
+    
+}
+
+.column p{    
+    width: 100%;    
+}
+
+/* -------- FOOTER ------- */
+.footer{
+    font-size: 18px;
+    height: 60px;
+    background: #004B70;
+    color: white;
+    padding: 10px 30px;
+    margin-top: auto;
+    text-align: center;  
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;     
+}

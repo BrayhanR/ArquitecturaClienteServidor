@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cliente/Servidor</title>
+    <link rel="stylesheet" href="CSS/stylespage2.css"
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div id="student">
+                <h4>Brayhan Sty Rodriguez Rueda. | Grupo: 202047916_21</h4>
+            </div>
+            <div id="UNADlogo">
+                <img src="images/Logo_unad_color.png">
+            </div>            
+        </div>
+        <div class="title">
+                <h1>Arquitectura Cliente/Servidor y Análisis de Requisitos en la Web</h1>
+        </div>
+        <div id="menu">
+            <a href="index.html">Inicio</a>
+            <a href="cliente-servidor.html" class="active">Arquitectura Cliente/Servidor</a>
+            <a href="usuario-investigacion.html">Usuario, Investigación y Requisitos</a>
+            <a href="Referencias.html">Referencias</a>
+        </div>
+        <div class="paragrahs">
+            <div class="column">
+                <h3>Cliente.</h3>
+                    <p>El cliente es el dispositivo o aplicación que realiza una solicitud a un servidor para obtener un servicio o recurso. En el contexto web, el cliente suele ser un navegador como Chrome, Edge o Firefox, que permite al usuario interactuar con una página web.</p>
+            </div>
+            <div class="column">
+                <h3>Servidor</h3>
+                    <p>El servidor es el sistema que recibe las solicitudes del cliente, las procesa y devuelve una respuesta. Este puede ejecutar la lógica del negocio, acceder a bases de datos, validar información y generar contenido dinámico antes de enviarlo al cliente.</p>           
+            </div>
+            <div class="column">            
+                <h3>¿Cómo se comunican?</h3>
+                    <p>La comunicación entre cliente y servidor se realiza mediante protocolos de red, principalmente HTTP o HTTPS. El cliente envía una solicitud (request) y el servidor responde con los datos solicitados (response). Este intercambio ocurre constantemente cada vez que el usuario interactúa con una aplicación web.</p>
+                    <p>La arquitectura Cliente/Servidor es un modelo donde el cliente, normalmente un navegador web, envía solicitudes al servidor, y este las procesa y responde con información. El servidor ejecuta la lógica del negocio, accede a bases de datos y devuelve resultados al cliente para ser mostrados al usuario.</p>         
+            </div>
+            <div class="column">
+                <h2>Funcionamiento.</h2>
+                    <h3>Petición HTTP</h3>
+                        <p>El usuario interactúa con la página web (por ejemplo, al hacer clic en un botón o enviar un formulario). El navegador genera una solicitud HTTP y la envía al servidor.</p>
+                    <h3>Procesamiento.</h3>
+                        <p>El servidor recibe la solicitud, ejecuta la lógica correspondiente, puede consultar una base de datos, validar información o realizar cálculos.</p>
+                    <h3>Respuesta.</h3>
+                        <p>El servidor envía una respuesta al cliente, generalmente en formato HTML, JSON u otro tipo de contenido, que el navegador interpreta y muestra al usuario.</p>
+                    <h3>Diagrama cliente-Servidor.</h3>
+                        <img src="images/esquema cliente servidor.jpg">                
+
+            </div>
+            <div class="column">
+                <h3>Importancia de la web dinámica.</h3>
+                    <p>La arquitectura Cliente/Servidor es fundamental para el desarrollo de aplicaciones web dinámicas, ya que permite separar la presentación del procesamiento de datos.</p>
+                    <p>Gracias a este modelo:</p>
+                        <ul>
+                            <li>Se logra mayor interactividad.</li>
+                            <li>Se pueden manejar bases de datos.</li>
+                            <li>Se facilita la esdcalabilidad del sistema.</li>
+                            <li>Se mejora la seguridad al centralizar el control en el servidor.</li>                        
+                        </ul>
+                    <p>Gracias a este modelo, las aplicaciones web pueden manejar múltiples usuarios, mostrar información en tiempo real y separar la presentación del procesamiento, mejorando el rendimiento y mantenimiento del sistema.</p>
+                </div>
+            <div class="column">
+                <h3>Ventajas.</h3>
+                    <ul>
+                        <li>Sepación clara de responsabilidades.</li>
+                        <li>Mayor control y seguridad desde el servidor.</li>
+                        <li>Mejor esdcalabilidad.</li>
+                        <li>Soporte para múltiples usuarios.</li>
+                        <li>Mantenimiento más sencillo.</li>
+                        <li>Centralización de datos.</li>
+                    </ul>
+            </div>
+            <div class="column">
+                <h2>Ejemplos.</h2>
+                    <p>Algunos ejemplos cotidianos de arquitectura Cliente/Servidor en la web son:</p>
+                        <ul>
+                            <li>Formularios de registro o contacto.</li>
+                            <li>Inicio de sesión (login).</li>
+                            <li>Consultas a bases de datos.</li>
+                            <li>Compras en línea.</li>
+                            <li>Playaforma educativas o bancarias.</li>
+                        </ul>
+                    <p>Por ejemplo, cuando un usuario inicia sesión, el navegador envía sus credenciales al servidor, este las valida en la base de datos y devuelve una respuesta autorizando o rechazando el acceso.</p>
+
+            </div>
+            </div> 
+        <footer class="footer">
+            <div>
+                <p>Curso: Desarrollo de aplicaciones para web - (202047916A_2201)</p>
+            </div>
+        </div>   
+    </div>    
+</body>
+</html>
